@@ -1,0 +1,2248 @@
+# PROJECT: GAMEMIND AI – AI-POWERED GAMIFIED LEARNING PLATFORM
+
+Act as a professional full-stack developer, UI/UX designer, AI/ML engineer, educational technology expert, and game developer.
+
+I am providing my existing GameMind AI prototype as an HTML file. Your task is to transform it into a complete, modern, intelligent, interactive, entertaining, and educational gaming platform for:
+
+1. School students – Classes 1 to 10.
+2. Intermediate students – 1st and 2nd Year.
+3. B.Tech students – 1st, 2nd, 3rd, and 4th Year (all 8 semesters).
+
+The main goal is to make students learn their academic subjects through innovative, funny, creative, challenging, and interactive games instead of traditional boring learning methods.
+
+IMPORTANT: Do not simply create a website containing MCQ quizzes. Build a real educational gaming platform where every subject, chapter, unit, topic, and subtopic can have an appropriate game experience.
+
+---
+
+# 1. FIRST: ANALYSE MY EXISTING PROJECT
+
+Before making changes:
+
+- Carefully inspect the complete existing HTML, CSS, and JavaScript code.
+- Understand the current application structure, features, design, and functionality.
+- Identify existing features that are useful.
+- Preserve working features wherever possible.
+- Fix existing bugs and incomplete functionality.
+- Improve the current design and architecture.
+- Do not unnecessarily delete or replace existing functionality.
+- Upgrade the existing project into a complete working application.
+
+Do not just provide suggestions or sample code. Implement the actual application.
+
+# 2. STUDENT REGISTRATION AND LEARNING PATH SELECTION
+
+When students open GameMind AI, provide an attractive registration and login experience.
+
+After registration, students should select their educational category.
+
+### A. School students
+- Class 1
+- Class 2
+- Class 3
+- Class 4
+- Class 5
+- Class 6
+- Class 7
+- Class 8
+- Class 9
+- Class 10
+
+### B. Intermediate students
+- Intermediate 1st Year
+- Intermediate 2nd Year
+
+Streams:
+- MPC
+- BiPC
+- MEC
+- CEC
+
+### C. B.Tech students
+
+Years:
+- 1st Year
+- 2nd Year
+- 3rd Year
+- 4th Year
+
+Semesters:
+- Semester 1 to Semester 8
+
+Branches:
+- Computer Science and Engineering (CSE)
+- Information Technology (IT)
+- Artificial Intelligence and Machine Learning (AI&ML)
+- Data Science
+- Cybersecurity
+- Electronics and Communication Engineering (ECE)
+- Electrical and Electronics Engineering (EEE)
+- Mechanical Engineering
+- Civil Engineering
+- Other configurable engineering branches.
+
+After selection, show only the subjects, chapters, topics, and games relevant to that student's educational level.
+
+Students must be able to change their academic selection when necessary.
+
+# 3. COMPLETE SCHOOL CURRICULUM – CLASSES 1 TO 10
+
+Create a structured school curriculum.
+
+Include subjects, chapters, units, topics, and subtopics for every class.
+
+Support:
+- CBSE
+- ICSE
+- Andhra Pradesh State Board
+- Telangana State Board
+- Other configurable Indian state boards.
+
+Do not assume every board follows the same syllabus. Let students select their board and academic year.
+
+## CLASS 1
+
+Subjects:
+- English
+- Mathematics
+- Environmental Studies (EVS)
+- General Knowledge
+- Computer Basics
+- Second Language, where applicable.
+
+Topics:
+
+Mathematics:
+- Numbers
+- Counting
+- Number names
+- Addition
+- Subtraction
+- Shapes
+- Patterns
+- Comparisons
+- Measurement
+- Time
+- Basic money concepts.
+
+English:
+- Alphabets
+- Vowels and consonants
+- Phonics
+- Word formation
+- Picture vocabulary
+- Naming words
+- Action words
+- Simple sentences
+- Reading comprehension
+- Basic spelling.
+
+EVS:
+- Myself
+- My family
+- My body
+- Food
+- Clothes
+- Houses
+- Animals
+- Birds
+- Plants
+- Water
+- Transport
+- Seasons
+- Cleanliness
+- My surroundings.
+
+Computer:
+- Parts of a computer
+- Keyboard
+- Mouse
+- Monitor
+- Basic computer usage.
+
+## CLASS 2
+
+Subjects:
+- English
+- Mathematics
+- EVS
+- General Knowledge
+- Computer Basics
+- Second Language.
+
+Topics:
+
+Mathematics:
+- Place value
+- Two-digit and three-digit numbers
+- Addition
+- Subtraction
+- Multiplication basics
+- Division basics
+- Fractions introduction
+- Shapes
+- Patterns
+- Measurement
+- Time
+- Money.
+
+English:
+- Nouns
+- Pronouns
+- Verbs
+- Adjectives
+- Sentence formation
+- Punctuation
+- Vocabulary
+- Reading
+- Comprehension
+- Basic grammar.
+
+EVS:
+- Living and non-living things
+- Plants
+- Animals
+- Human body
+- Food and nutrition
+- Water
+- Air
+- Family
+- Neighbourhood
+- Transport
+- Safety
+- Festivals
+- Environment.
+
+Computer:
+- Computer components
+- Keyboard functions
+- Mouse operations
+- Paint applications
+- Basic typing.
+
+## CLASS 3
+
+Subjects:
+- English
+- Mathematics
+- Environmental Studies
+- General Science
+- Social Studies
+- Computer Science
+- Second Language.
+
+Mathematics:
+- Numbers
+- Place value
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Fractions
+- Shapes
+- Perimeter introduction
+- Measurement
+- Time
+- Money
+- Data handling.
+
+English:
+- Parts of speech
+- Nouns
+- Pronouns
+- Verbs
+- Adjectives
+- Tenses introduction
+- Articles
+- Prepositions
+- Vocabulary
+- Comprehension
+- Paragraph writing.
+
+Science and EVS:
+- Plants
+- Animals
+- Human body
+- Food
+- Water
+- Air
+- Soil
+- Light
+- Sound
+- Materials
+- Environment
+- Natural resources.
+
+Social Studies:
+- Family
+- Community
+- Neighbourhood
+- Directions
+- Maps introduction
+- Transport
+- Communication
+- Our country.
+
+Computer:
+- Hardware
+- Software
+- Input devices
+- Output devices
+- Keyboard
+- Mouse
+- Drawing applications
+- Introduction to the internet.
+
+## CLASS 4
+
+Subjects:
+- English
+- Mathematics
+- Science
+- Social Studies
+- Computer Science
+- Second Language.
+
+Mathematics:
+- Large numbers
+- Place value
+- Operations
+- Multiplication
+- Division
+- Factors
+- Multiples
+- Fractions
+- Decimals introduction
+- Geometry
+- Angles
+- Perimeter
+- Area introduction
+- Measurement
+- Time
+- Money
+- Data handling.
+
+English:
+- Grammar
+- Parts of speech
+- Tenses
+- Articles
+- Prepositions
+- Conjunctions
+- Sentence construction
+- Comprehension
+- Vocabulary
+- Letter writing
+- Story writing.
+
+Science:
+- Plants
+- Animals
+- Human body systems
+- Food and digestion
+- Teeth
+- States of matter
+- Force
+- Energy
+- Water cycle
+- Air
+- Soil
+- Natural resources
+- Environment.
+
+Social Studies:
+- Maps
+- Directions
+- India
+- States and capitals
+- Landforms
+- History introduction
+- Community
+- Transport
+- Resources
+- Local government.
+
+Computer:
+- Computer systems
+- Operating systems
+- Word processing
+- Presentation basics
+- Internet safety
+- Basic coding concepts.
+
+## CLASS 5
+
+Subjects:
+- English
+- Mathematics
+- Science
+- Social Studies
+- Computer Science
+- Second Language.
+
+Mathematics:
+- Large numbers
+- Four fundamental operations
+- Factors and multiples
+- Prime and composite numbers
+- Fractions
+- Decimals
+- Percentage introduction
+- Geometry
+- Angles
+- Perimeter
+- Area
+- Volume introduction
+- Measurement
+- Time
+- Data handling.
+
+English:
+- Grammar
+- Tenses
+- Nouns
+- Pronouns
+- Verbs
+- Adverbs
+- Adjectives
+- Prepositions
+- Conjunctions
+- Comprehension
+- Creative writing
+- Vocabulary.
+
+Science:
+- Human body
+- Digestive system
+- Respiratory system
+- Circulatory system
+- Plants
+- Animals
+- Food chains
+- Force
+- Energy
+- Electricity introduction
+- Matter
+- Water cycle
+- Solar system
+- Environmental protection.
+
+Social Studies:
+- Indian history
+- Geography
+- Continents
+- Oceans
+- Indian states
+- Natural resources
+- Government
+- Constitution introduction
+- Transport
+- Communication
+- Agriculture.
+
+Computer:
+- Hardware and software
+- Operating systems
+- Word processing
+- Presentations
+- Internet
+- Cyber safety
+- Basic programming
+- Algorithms introduction.
+
+## CLASS 6
+
+Subjects:
+- Mathematics
+- Science
+- English
+- Social Science
+- Computer Science
+- Second Language.
+
+Mathematics:
+- Knowing numbers
+- Whole numbers
+- Integers
+- Fractions
+- Decimals
+- Ratio and proportion
+- Algebra introduction
+- Basic equations
+- Geometry
+- Angles
+- Triangles
+- Symmetry
+- Mensuration
+- Data handling.
+
+Science:
+- Food and components
+- Nutrition
+- Materials
+- Separation of substances
+- Changes around us
+- Living organisms
+- Body movements
+- Motion and measurement
+- Light
+- Electricity
+- Magnets
+- Water
+- Air
+- Environment.
+
+Social Science:
+- Ancient history
+- Early humans
+- Early civilizations
+- Earth and globes
+- Maps
+- Continents
+- Oceans
+- India
+- Diversity
+- Government
+- Local administration.
+
+Computer:
+- Computer fundamentals
+- Operating systems
+- Internet
+- Digital communication
+- Introduction to algorithms
+- Scratch programming
+- Basic coding.
+
+## CLASS 7
+
+Subjects:
+- Mathematics
+- Science
+- English
+- Social Science
+- Computer Science
+- Second Language.
+
+Mathematics:
+- Integers
+- Fractions
+- Decimals
+- Rational numbers
+- Exponents
+- Algebraic expressions
+- Linear equations
+- Ratio and proportion
+- Percentage
+- Profit and loss
+- Simple interest
+- Lines and angles
+- Triangles
+- Congruence
+- Perimeter
+- Area
+- Data handling.
+
+Science:
+- Nutrition in plants
+- Nutrition in animals
+- Respiration
+- Transportation
+- Reproduction in plants
+- Heat
+- Acids and bases
+- Physical and chemical changes
+- Weather and climate
+- Soil
+- Motion and time
+- Electric current
+- Light
+- Forests
+- Wastewater management.
+
+Social Science:
+- Medieval history
+- Kingdoms and empires
+- Geography
+- Environment
+- Atmosphere
+- Water
+- Natural vegetation
+- Democracy
+- State government
+- Markets
+- Media.
+
+Computer:
+- Programming fundamentals
+- Flowcharts
+- Algorithms
+- Python introduction
+- HTML basics
+- Cybersecurity
+- Digital literacy.
+
+## CLASS 8
+
+Subjects:
+- Mathematics
+- Science
+- English
+- Social Science
+- Computer Science
+- Second Language.
+
+Mathematics:
+- Rational numbers
+- Linear equations
+- Squares and square roots
+- Cubes and cube roots
+- Exponents
+- Algebraic expressions
+- Factorisation
+- Comparing quantities
+- Percentage
+- Compound interest
+- Direct and inverse proportion
+- Geometry
+- Quadrilaterals
+- Mensuration
+- Data handling
+- Probability introduction.
+
+Science:
+- Crop production
+- Microorganisms
+- Synthetic materials
+- Metals and non-metals
+- Coal and petroleum
+- Combustion
+- Conservation
+- Cell structure
+- Reproduction
+- Force and pressure
+- Friction
+- Sound
+- Chemical effects of current
+- Light
+- Stars and solar system
+- Pollution.
+
+Social Science:
+- Modern Indian history
+- Colonialism
+- Freedom movement
+- Resources
+- Agriculture
+- Industries
+- Human resources
+- Constitution
+- Parliament
+- Judiciary
+- Law and social justice.
+
+Computer:
+- Python fundamentals
+- Variables
+- Data types
+- Conditions
+- Loops
+- Functions introduction
+- HTML
+- CSS
+- Internet
+- Networking
+- Cybersecurity
+- Database introduction.
+
+## CLASS 9
+
+Subjects:
+- Mathematics
+- Physics
+- Chemistry
+- Biology
+- English
+- Social Science
+- Computer Science.
+
+Mathematics:
+- Number systems
+- Polynomials
+- Coordinate geometry
+- Linear equations in two variables
+- Euclid's geometry
+- Lines and angles
+- Triangles
+- Quadrilaterals
+- Circles
+- Heron's formula
+- Surface areas and volumes
+- Statistics
+- Probability.
+
+Physics:
+- Motion
+- Distance and displacement
+- Speed and velocity
+- Acceleration
+- Newton's laws
+- Force
+- Gravitation
+- Work
+- Energy
+- Power
+- Sound.
+
+Chemistry:
+- Matter
+- States of matter
+- Mixtures
+- Separation techniques
+- Atoms and molecules
+- Atomic structure
+- Chemical formulae
+- Chemical reactions.
+
+Biology:
+- Cell structure
+- Cell organelles
+- Tissues
+- Diversity
+- Classification
+- Health and disease
+- Natural resources
+- Food resources.
+
+Social Science:
+- History
+- Geography
+- Democratic politics
+- Economics
+- Climate
+- Natural vegetation
+- Population
+- Democracy
+- Constitution
+- Poverty
+- Food security.
+
+Computer:
+- Computer systems
+- Python
+- Variables
+- Operators
+- Conditional statements
+- Loops
+- HTML
+- Internet
+- Networking
+- Cyber safety.
+
+## CLASS 10
+
+Subjects:
+- Mathematics
+- Physics
+- Chemistry
+- Biology
+- English
+- Social Science
+- Computer Science.
+
+Mathematics:
+- Real numbers
+- Polynomials
+- Pair of linear equations
+- Quadratic equations
+- Arithmetic progressions
+- Triangles
+- Coordinate geometry
+- Trigonometry
+- Applications of trigonometry
+- Circles
+- Areas related to circles
+- Surface areas and volumes
+- Statistics
+- Probability.
+
+Physics:
+- Light
+- Reflection
+- Refraction
+- Human eye
+- Electricity
+- Electric current
+- Resistance
+- Magnetic effects of current
+- Energy sources.
+
+Chemistry:
+- Chemical reactions
+- Chemical equations
+- Acids
+- Bases
+- Salts
+- Metals
+- Non-metals
+- Carbon compounds
+- Periodic classification.
+
+Biology:
+- Life processes
+- Nutrition
+- Respiration
+- Transportation
+- Excretion
+- Control and coordination
+- Reproduction
+- Heredity
+- Evolution
+- Environment.
+
+Social Science:
+- Nationalism
+- Indian freedom struggle
+- Resources
+- Agriculture
+- Manufacturing industries
+- Political parties
+- Federalism
+- Democracy
+- Development
+- Money and credit
+- Globalisation.
+
+Computer:
+- Programming
+- Python
+- Functions
+- Lists
+- Strings
+- HTML
+- CSS
+- Database fundamentals
+- Internet
+- Cybersecurity.
+
+IMPORTANT: These are curriculum planning examples, not a claim that every board has identical chapters. Load the exact selected board's syllabus and allow administrators to update it.
+
+# 4. COMPLETE INTERMEDIATE CURRICULUM
+
+Support Intermediate 1st Year and 2nd Year.
+
+Students should select:
+- Board
+- Academic year
+- Year
+- Stream
+- Subjects.
+
+Support Andhra Pradesh and Telangana Intermediate syllabus configurations and other boards where applicable.
+
+## MPC – Mathematics, Physics, Chemistry
+
+### Mathematics 1st Year
+Include relevant syllabus units such as:
+- Functions
+- Mathematical induction
+- Matrices
+- Addition of vectors
+- Product of vectors
+- Trigonometric ratios
+- Trigonometric identities
+- Trigonometric equations
+- Inverse trigonometric functions
+- Hyperbolic functions
+- Properties of triangles
+- Coordinate geometry
+- Straight lines
+- Pair of straight lines
+- Circle
+- System of circles
+- Parabola
+- Ellipse
+- Hyperbola
+- Limits
+- Continuity
+- Differentiation.
+
+### Mathematics 2nd Year
+Include:
+- Complex numbers
+- De Moivre's theorem
+- Quadratic expressions
+- Theory of equations
+- Permutations and combinations
+- Binomial theorem
+- Partial fractions
+- Measures of dispersion
+- Probability
+- Random variables
+- Probability distributions
+- Correlation
+- Regression
+- Integration
+- Definite integrals
+- Differential equations
+- Applications of derivatives.
+
+### Physics 1st Year
+- Physical world
+- Units and measurements
+- Motion in a straight line
+- Motion in a plane
+- Laws of motion
+- Work, energy and power
+- Systems of particles
+- Rotational motion
+- Oscillations
+- Gravitation
+- Mechanical properties of solids
+- Mechanical properties of fluids
+- Thermal properties
+- Thermodynamics
+- Kinetic theory
+- Waves.
+
+### Physics 2nd Year
+- Electric charges and fields
+- Electrostatic potential
+- Capacitance
+- Current electricity
+- Moving charges and magnetism
+- Magnetism and matter
+- Electromagnetic induction
+- Alternating current
+- Electromagnetic waves
+- Ray optics
+- Wave optics
+- Dual nature of radiation
+- Atoms
+- Nuclei
+- Semiconductor electronics.
+
+### Chemistry 1st Year
+- Basic concepts
+- Atomic structure
+- Periodicity
+- Chemical bonding
+- States of matter
+- Thermodynamics
+- Chemical equilibrium
+- Ionic equilibrium
+- Redox reactions
+- Hydrogen
+- s-block elements
+- p-block elements
+- Organic chemistry fundamentals
+- Hydrocarbons
+- Environmental chemistry.
+
+### Chemistry 2nd Year
+- Solid state
+- Solutions
+- Electrochemistry
+- Chemical kinetics
+- Surface chemistry
+- Metallurgy
+- p-block elements
+- d-block elements
+- f-block elements
+- Coordination compounds
+- Haloalkanes
+- Haloarenes
+- Alcohols
+- Phenols
+- Ethers
+- Aldehydes
+- Ketones
+- Carboxylic acids
+- Amines
+- Biomolecules
+- Polymers
+- Chemistry in everyday life.
+
+## BiPC – Biology, Physics, Chemistry
+
+Include Physics and Chemistry topics from the corresponding Intermediate syllabus.
+
+### Biology 1st Year
+- Diversity of living organisms
+- Biological classification
+- Plant kingdom
+- Animal kingdom
+- Morphology of flowering plants
+- Anatomy of flowering plants
+- Structural organisation in animals
+- Cell structure
+- Biomolecules
+- Cell cycle
+- Cell division
+- Transport in plants
+- Mineral nutrition
+- Photosynthesis
+- Respiration in plants
+- Plant growth and development.
+
+### Biology 2nd Year
+- Reproduction in organisms
+- Sexual reproduction in flowering plants
+- Human reproduction
+- Reproductive health
+- Genetics
+- Molecular basis of inheritance
+- Evolution
+- Human health and disease
+- Microbes in human welfare
+- Biotechnology principles
+- Biotechnology applications
+- Organisms and populations
+- Ecosystem
+- Biodiversity
+- Environmental issues.
+
+## MEC – Mathematics, Economics, Commerce
+
+### Mathematics
+Include the applicable first- and second-year mathematics syllabus.
+
+### Economics
+- Introduction to economics
+- Microeconomics
+- Macroeconomics
+- Demand
+- Supply
+- Consumer behaviour
+- Production
+- Cost
+- Market structures
+- National income
+- Money
+- Banking
+- Government budget
+- Public finance
+- International trade
+- Economic development
+- Indian economy
+- Inflation
+- Employment
+- Poverty
+- Economic planning.
+
+### Commerce
+- Business fundamentals
+- Forms of business organisation
+- Business services
+- Trade
+- Banking
+- Insurance
+- Entrepreneurship
+- Accounting fundamentals
+- Journal
+- Ledger
+- Trial balance
+- Financial statements
+- Business finance
+- Marketing
+- Consumer protection
+- Management.
+
+## CEC – Civics, Economics, Commerce
+
+### Civics / Political Science
+- Political theory
+- Constitution
+- Fundamental rights
+- Fundamental duties
+- Democracy
+- Citizenship
+- Government
+- Legislature
+- Executive
+- Judiciary
+- Federalism
+- Elections
+- Political parties
+- Local government
+- Indian political system
+- International relations.
+
+### Economics
+Include all relevant first- and second-year economics units.
+
+### Commerce
+Include all relevant first- and second-year commerce units.
+
+IMPORTANT:
+- Show subjects and topics according to the selected stream and year.
+- Allow students to select an individual subject.
+- Include chapter-wise and topic-wise games.
+- Add numericals, conceptual challenges, diagrams, case studies, practical applications, and revision games.
+- Do not assume all Intermediate boards use identical subject divisions or chapter numbering.
+
+# 5. COMPLETE B.TECH CURRICULUM – SEMESTER-WISE
+
+Build a semester-based learning system for all four years.
+
+Students must select:
+- University
+- Regulation
+- Branch
+- Academic year
+- Semester
+- Subject
+- Unit
+- Topic
+- Subtopic.
+
+Include configurable curricula for different universities and regulations.
+
+Do not force the same semester-wise subjects on every university. Use the selected university's actual curriculum when available. If official details are not available, clearly label the curriculum as sample content.
+
+## B.TECH YEAR 1 – SEMESTERS 1 AND 2
+
+Support common engineering foundation subjects.
+
+Possible subjects:
+- Engineering Mathematics I
+- Engineering Mathematics II
+- Engineering Physics
+- Engineering Chemistry
+- Programming for Problem Solving
+- Python Programming
+- C Programming
+- Basic Electrical Engineering
+- Basic Electronics Engineering
+- Engineering Graphics
+- Engineering Mechanics
+- English Communication
+- Environmental Science
+- Workshop Practice
+- Engineering Chemistry Laboratory
+- Physics Laboratory
+- Programming Laboratory.
+
+Example topics:
+- Differential calculus
+- Integral calculus
+- Differential equations
+- Matrices
+- Vector calculus
+- Probability
+- Statistics
+- Quantum physics
+- Semiconductor physics
+- Optics
+- Electrochemistry
+- Chemical bonding
+- Materials science
+- Basic circuits
+- Ohm's law
+- Kirchhoff's laws
+- Electrical machines
+- Logic gates
+- Number systems
+- Programming fundamentals
+- Variables
+- Data types
+- Operators
+- Conditions
+- Loops
+- Functions
+- Arrays
+- Basic algorithms
+- Engineering drawing
+- Projections
+- Sections
+- 3D modelling fundamentals.
+
+## B.TECH YEAR 2 – SEMESTERS 3 AND 4
+
+### CSE / IT / AI&ML / Data Science / Cybersecurity
+
+Possible subjects:
+- Data Structures
+- Object-Oriented Programming
+- Discrete Mathematics
+- Computer Organisation
+- Digital Logic Design
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Design and Analysis of Algorithms
+- Theory of Computation
+- Software Engineering
+- Probability and Statistics
+- Web Technologies
+- Artificial Intelligence Fundamentals.
+
+Topics:
+- Arrays
+- Linked lists
+- Stacks
+- Queues
+- Trees
+- Binary search trees
+- Graphs
+- Searching
+- Sorting
+- Recursion
+- Classes
+- Objects
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Abstraction
+- SQL
+- Relational databases
+- Normalisation
+- Transactions
+- Process management
+- CPU scheduling
+- Deadlocks
+- Memory management
+- File systems
+- Network models
+- TCP/IP
+- Routing
+- Switching
+- Algorithm complexity
+- Greedy algorithms
+- Dynamic programming
+- Software development life cycle
+- Software testing.
+
+### ECE
+
+Possible subjects:
+- Electronic Devices
+- Network Analysis
+- Analog Circuits
+- Digital Electronics
+- Signals and Systems
+- Electromagnetic Fields
+- Control Systems
+- Communication Fundamentals.
+
+Topics:
+- Semiconductor devices
+- Diodes
+- Transistors
+- Amplifiers
+- Oscillators
+- Boolean algebra
+- Logic gates
+- Flip-flops
+- Counters
+- Signals
+- Systems
+- Convolution
+- Fourier transforms
+- Laplace transforms
+- Feedback
+- Modulation.
+
+### EEE
+
+Possible subjects:
+- Electrical Machines
+- Network Theory
+- Power Systems
+- Control Systems
+- Analog Electronics
+- Digital Electronics
+- Electromagnetic Fields.
+
+Topics:
+- Transformers
+- DC machines
+- AC machines
+- Three-phase circuits
+- Circuit analysis
+- Power generation
+- Transmission
+- Distribution
+- Feedback control
+- Power electronics.
+
+### Mechanical Engineering
+
+Possible subjects:
+- Engineering Thermodynamics
+- Fluid Mechanics
+- Manufacturing Processes
+- Strength of Materials
+- Material Science
+- Engineering Mechanics
+- Kinematics of Machines.
+
+Topics:
+- Thermodynamic laws
+- Heat transfer
+- Fluid properties
+- Fluid statics
+- Fluid dynamics
+- Stress and strain
+- Bending
+- Torsion
+- Manufacturing methods
+- Casting
+- Welding
+- Machining
+- Machine components.
+
+### Civil Engineering
+
+Possible subjects:
+- Surveying
+- Building Materials
+- Strength of Materials
+- Structural Analysis
+- Fluid Mechanics
+- Engineering Geology
+- Concrete Technology.
+
+Topics:
+- Levelling
+- Theodolite
+- Surveying methods
+- Stress and strain
+- Structural loads
+- Beams
+- Trusses
+- Soil properties
+- Cement
+- Concrete
+- Building materials
+- Fluid flow.
+
+## B.TECH YEAR 3 – SEMESTERS 5 AND 6
+
+### CSE / IT
+
+Possible subjects:
+- Compiler Design
+- Artificial Intelligence
+- Machine Learning
+- Web Development
+- Cloud Computing
+- Computer Graphics
+- Information Security
+- Distributed Systems
+- Data Warehousing
+- Mobile Application Development
+- Advanced Database Systems.
+
+Topics:
+- Lexical analysis
+- Parsing
+- Code generation
+- Search algorithms
+- Knowledge representation
+- Machine learning models
+- Regression
+- Classification
+- Clustering
+- Decision trees
+- Neural networks
+- Deep learning fundamentals
+- HTML
+- CSS
+- JavaScript
+- Frontend development
+- Backend development
+- APIs
+- Cloud architecture
+- Virtualisation
+- Distributed computing
+- Encryption
+- Authentication
+- Authorisation
+- Network security
+- Computer graphics
+- Rendering.
+
+### AI&ML
+
+Possible subjects:
+- Machine Learning
+- Deep Learning
+- Artificial Intelligence
+- Natural Language Processing
+- Computer Vision
+- Data Mining
+- Reinforcement Learning
+- Neural Networks.
+
+Topics:
+- Supervised learning
+- Unsupervised learning
+- Regression
+- Classification
+- Clustering
+- Feature engineering
+- Model evaluation
+- CNN
+- RNN
+- Transformers
+- Natural language processing
+- Image recognition
+- Object detection
+- Reinforcement learning
+- Model optimisation.
+
+### Data Science
+
+Possible subjects:
+- Data Analytics
+- Statistical Learning
+- Big Data
+- Data Visualisation
+- Data Mining
+- Machine Learning
+- Database Systems.
+
+Topics:
+- Data collection
+- Data cleaning
+- Exploratory data analysis
+- Probability
+- Statistical inference
+- Regression
+- Classification
+- Clustering
+- Data pipelines
+- Big data processing
+- Visualisation
+- Predictive analytics.
+
+### Cybersecurity
+
+Possible subjects:
+- Network Security
+- Cryptography
+- Ethical Hacking
+- Digital Forensics
+- Information Assurance
+- Secure Software Development.
+
+Topics:
+- Encryption
+- Decryption
+- Hashing
+- Digital signatures
+- Authentication
+- Network protocols
+- Security principles
+- Vulnerability assessment
+- Secure coding
+- Digital evidence
+- Access control
+- Risk management.
+
+### ECE
+
+Possible subjects:
+- Digital Signal Processing
+- Microprocessors
+- Microcontrollers
+- VLSI Design
+- Analog Communication
+- Digital Communication
+- Embedded Systems
+- Antenna and Wave Propagation.
+
+Topics:
+- Sampling
+- Quantisation
+- Digital filters
+- Microprocessor architecture
+- Assembly language
+- VLSI fabrication
+- CMOS
+- Communication systems
+- Embedded programming
+- Antenna parameters.
+
+### EEE
+
+Possible subjects:
+- Power Electronics
+- Electrical Drives
+- Power Systems
+- Renewable Energy
+- Electrical Measurements
+- Microprocessors and Microcontrollers.
+
+Topics:
+- Rectifiers
+- Inverters
+- Converters
+- Motor drives
+- Power system protection
+- Solar energy
+- Wind energy
+- Electrical measurements
+- Control of electrical machines.
+
+### Mechanical
+
+Possible subjects:
+- Heat Transfer
+- Machine Design
+- Dynamics of Machinery
+- Manufacturing Technology
+- Refrigeration and Air Conditioning
+- Industrial Engineering.
+
+Topics:
+- Conduction
+- Convection
+- Radiation
+- Gear design
+- Bearings
+- Shafts
+- Machine dynamics
+- CNC machining
+- Refrigeration cycles
+- Production planning.
+
+### Civil
+
+Possible subjects:
+- Geotechnical Engineering
+- Transportation Engineering
+- Environmental Engineering
+- Design of Concrete Structures
+- Hydraulics
+- Structural Analysis.
+
+Topics:
+- Soil mechanics
+- Foundation design
+- Highway engineering
+- Traffic engineering
+- Water treatment
+- Wastewater treatment
+- Reinforced concrete
+- Structural design
+- Hydrology
+- Hydraulic structures.
+
+## B.TECH YEAR 4 – SEMESTERS 7 AND 8
+
+Possible subjects across branches:
+- Advanced Electives
+- Professional Electives
+- Open Electives
+- Major Project
+- Internship
+- Seminar
+- Research and Innovation
+- Industry-Oriented Courses.
+
+Include branch-specific advanced subjects.
+
+Examples:
+
+CSE:
+- Advanced AI
+- Advanced Machine Learning
+- Blockchain
+- Advanced Cloud Computing
+- Big Data Engineering
+- Advanced Cybersecurity
+- Internet of Things
+- Software Architecture.
+
+AI&ML:
+- Generative AI
+- Large Language Models
+- Advanced Deep Learning
+- AI Ethics
+- MLOps
+- Intelligent Systems.
+
+Data Science:
+- Advanced Analytics
+- Big Data Engineering
+- Data Engineering
+- Predictive Modelling
+- Business Intelligence.
+
+Cybersecurity:
+- Advanced Penetration Testing
+- Cloud Security
+- Security Operations
+- Incident Response
+- Malware Analysis
+- Digital Forensics.
+
+ECE:
+- Wireless Communication
+- Satellite Communication
+- Advanced VLSI
+- Robotics
+- IoT
+- Advanced Embedded Systems.
+
+EEE:
+- Smart Grids
+- Electric Vehicles
+- Renewable Energy Systems
+- Advanced Power Electronics
+- Power System Protection.
+
+Mechanical:
+- Robotics
+- Mechatronics
+- Advanced Manufacturing
+- Automobile Engineering
+- Computational Fluid Dynamics
+- Industrial Automation.
+
+Civil:
+- Advanced Structural Engineering
+- Earthquake Engineering
+- Sustainable Construction
+- Smart Cities
+- Advanced Transportation Systems
+- Construction Management.
+
+Also include:
+- Project planning
+- Research methodology
+- Problem identification
+- System design
+- Technical documentation
+- Presentation skills
+- Industry case studies
+- Practical engineering challenges.
+
+IMPORTANT:
+Every branch must have its own curriculum configuration. The subjects above are examples, not a universal official semester-wise syllabus.
+
+# 6. INNOVATIVE EDUCATIONAL GAME ENGINE
+
+This is one of the most important requirements.
+
+Do not make GameMind AI a normal quiz website.
+
+Create a collection of genuinely interactive games. Games should be entertaining, funny, creative, visually attractive, educational, and challenging.
+
+Each game must teach or test a specific academic concept.
+
+## Game formats
+
+Create games such as:
+
+1. **Escape the Classroom**
+   - Solve subject-based challenges to escape.
+   - Each locked door represents a topic.
+
+2. **Math Monster Battle**
+   - Defeat monsters by solving mathematics problems.
+   - Correct answers give attack power.
+
+3. **Science Lab Simulator**
+   - Perform virtual experiments.
+   - Combine elements and observe results.
+
+4. **Code Detective**
+   - Find errors in code.
+   - Solve programming puzzles.
+
+5. **Memory Master**
+   - Match formulas, definitions, diagrams, and concepts.
+
+6. **Brain Racing**
+   - Solve questions to move a racing character forward.
+
+7. **Treasure Hunt**
+   - Solve clues based on academic topics to discover treasure.
+
+8. **Build Your City**
+   - Apply mathematics, physics, economics, and engineering concepts to build a city.
+
+9. **Mission Impossible**
+   - Complete a sequence of academic challenges.
+
+10. **Boss Battle**
+    - Defeat a difficult boss by solving progressively harder questions.
+
+11. **Formula Factory**
+    - Build formulas by arranging the correct components.
+
+12. **Word Wizard**
+    - Solve vocabulary and grammar challenges.
+
+13. **Virtual Engineering Workshop**
+    - Assemble circuits, structures, machines, and systems.
+
+14. **AI Challenge Arena**
+    - Solve AI and machine learning puzzles.
+
+15. **Business Tycoon**
+    - Learn economics, commerce, and financial concepts by managing a virtual business.
+
+16. **Biology Explorer**
+    - Explore cells, organs, ecosystems, and biological processes.
+
+17. **Physics Adventure**
+    - Apply force, energy, motion, electricity, and other physics concepts to solve missions.
+
+18. **Chemistry Mixing Lab**
+    - Identify substances, understand reactions, and balance chemical equations.
+
+19. **Geography Explorer**
+    - Explore countries, maps, climates, and geographical features.
+
+20. **History Time Machine**
+    - Travel through historical periods and solve history-based missions.
+
+21. **Rapid Fire Arena**
+    - Answer questions under time pressure.
+
+22. **Puzzle Builder**
+    - Arrange diagrams, equations, steps, or concepts in the correct sequence.
+
+23. **Simulation Challenge**
+    - Experiment with virtual systems and understand cause and effect.
+
+24. **Real-Life Problem Solver**
+    - Apply academic knowledge to realistic situations.
+
+25. **Multiplayer Knowledge Battle**
+    - Compete with classmates or friends.
+
+26. **Topic Detective**
+    - Find clues and identify the correct academic concept.
+
+27. **Survival Learning Challenge**
+    - Survive multiple rounds by applying subject knowledge.
+
+28. **Story-Based Adventure**
+    - Make decisions and solve subject-related challenges to progress through a story.
+
+29. **Engineering Design Challenge**
+    - Design and improve a virtual engineering solution.
+
+30. **Daily Brain Challenge**
+    - Complete a new short learning mission every day.
+
+Create more innovative game formats wherever useful.
+
+# 7. GAMES MUST MATCH THE STUDENT'S STANDARD
+
+Never show the same game design, difficulty, language, or complexity to every student.
+
+## Classes 1–2
+- Colourful cartoon environments.
+- Friendly characters.
+- Simple instructions.
+- Counting games.
+- Matching games.
+- Shape games.
+- Picture-based puzzles.
+- Basic vocabulary games.
+- Reward animations.
+- Short gameplay sessions.
+
+## Classes 3–5
+- Adventure games.
+- Treasure hunts.
+- Word puzzles.
+- Multiplication races.
+- Fraction puzzles.
+- Science exploration.
+- Geography discovery.
+- Memory challenges.
+
+## Classes 6–8
+- Logic puzzles.
+- Mystery missions.
+- Science experiments.
+- Algebra challenges.
+- Coding games.
+- Strategy games.
+- Geography missions.
+- Interactive simulations.
+
+## Classes 9–10
+- Competitive challenges.
+- Formula battles.
+- Physics simulations.
+- Chemistry reaction puzzles.
+- Mathematics problem-solving games.
+- Board-exam preparation missions.
+- Time-based challenges.
+- Conceptual and application-based games.
+
+## Intermediate 1st Year
+- Concept-building missions.
+- Numerical problem-solving.
+- Physics simulations.
+- Chemistry experiments.
+- Biology exploration.
+- Mathematics puzzle battles.
+- Economics and commerce scenarios.
+- Competitive topic challenges.
+
+## Intermediate 2nd Year
+- Advanced numerical challenges.
+- Entrance-exam preparation.
+- Multi-step problem-solving.
+- Conceptual boss battles.
+- Application-based challenges.
+- Time-based mock tests.
+- Advanced subject simulations.
+
+## B.Tech students
+- Technical simulations.
+- Coding competitions.
+- Debugging challenges.
+- Circuit-building games.
+- Database design games.
+- Engineering design simulations.
+- AI model-building challenges.
+- Cybersecurity puzzles.
+- Real-world case studies.
+- Technical escape rooms.
+- Virtual laboratories.
+- Branch-specific engineering missions.
+
+The user experience should become more sophisticated as the academic level increases.
+
+# 8. TOPIC-TO-GAME MAPPING SYSTEM
+
+Every topic must connect to an appropriate game.
+
+Examples:
+
+School Class 3 → Mathematics → Multiplication → Multiplication Racing Game.
+
+School Class 5 → Science → Solar System → Space Explorer Game.
+
+School Class 8 → Mathematics → Linear Equations → Equation Escape Room.
+
+School Class 10 → Physics → Electricity → Virtual Circuit Builder.
+
+Intermediate MPC → Mathematics → Integration → Integral Puzzle Challenge.
+
+Intermediate BiPC → Biology → Human Reproduction → Interactive Biology Explorer.
+
+Intermediate MEC → Economics → Demand and Supply → Market Simulation.
+
+Intermediate CEC → Civics → Indian Constitution → Constitution Quest.
+
+B.Tech CSE → Semester 3 → Data Structures → Tree Builder Challenge.
+
+B.Tech CSE → Semester 4 → Operating Systems → CPU Scheduling Simulator.
+
+B.Tech AI&ML → Machine Learning → Classification → Train Your AI Game.
+
+B.Tech ECE → Digital Electronics → Logic Gates → Circuit Builder.
+
+B.Tech EEE → Power Electronics → Rectifiers → Power Control Simulator.
+
+B.Tech Mechanical → Thermodynamics → Heat Engine Simulation.
+
+B.Tech Civil → Structural Engineering → Bridge Builder Challenge.
+
+The platform must generate or assign games based on:
+
+- Educational category.
+- Class or year.
+- Branch or stream.
+- Semester.
+- Subject.
+- Chapter.
+- Topic.
+- Difficulty.
+- Learning objective.
+
+A game should not be randomly assigned to an unrelated topic.
+
+# 9. GAMEPLAY REQUIREMENTS
+
+Every game should include:
+
+- Attractive start screen.
+- Clear instructions.
+- Interactive gameplay.
+- Different levels.
+- Easy, medium, and hard difficulty.
+- Score tracking.
+- Timer where appropriate.
+- Lives or attempts where appropriate.
+- Hints.
+- Feedback for answers.
+- Explanations of mistakes.
+- Rewards.
+- Completion screen.
+- Progress tracking.
+- Replay option.
+
+Games should be genuinely playable, not just decorative screens.
+
+Use animations, sound effects, character reactions, transitions, and visual feedback where appropriate.
+
+Include a sound toggle and accessibility controls.
+
+Do not make the games unnecessarily difficult or frustrating.
+
+# 10. AI-POWERED PERSONALIZED LEARNING
+
+Build intelligent learning features.
+
+The platform should track:
+
+- Correct answers.
+- Incorrect answers.
+- Time taken.
+- Attempts.
+- Game completion.
+- Topic-wise performance.
+- Difficulty level.
+- Repeated mistakes.
+- Improvement over time.
+
+Use these signals to:
+
+- Identify weak topics.
+- Recommend suitable games.
+- Adjust question difficulty.
+- Suggest revision.
+- Recommend the next learning activity.
+- Generate personalized learning paths.
+- Provide performance insights.
+
+When students repeatedly make mistakes, explain the concept using simple examples and give them another opportunity to practise.
+
+Do not claim to use machine learning unless an actual model or learning algorithm is implemented. If AI services are unavailable, provide working rule-based adaptive learning and clearly distinguish it from actual ML predictions.
+
+# 11. QUESTION BANK AND CONTENT MANAGEMENT
+
+Build a structured academic question bank.
+
+Each question should contain:
+- Category.
+- Class/year.
+- Stream/branch.
+- Semester, where applicable.
+- Subject.
+- Chapter.
+- Topic.
+- Difficulty.
+- Question.
+- Answer.
+- Explanation.
+- Hints.
+- Game type.
+
+Support:
+- Multiple-choice questions.
+- True or false.
+- Fill in the blanks.
+- Match the following.
+- Numerical problems.
+- Coding challenges.
+- Diagram-based questions.
+- Conceptual questions.
+- Application-based questions.
+- Case studies.
+
+Do not use only MCQs.
+
+Provide topic-wise practice, chapter-wise practice, full-subject practice, revision challenges, and mock tests.
+
+# 12. STUDENT DASHBOARD
+
+Create an attractive personalized dashboard.
+
+Display:
+- Student profile.
+- Selected educational category.
+- Class/year/semester.
+- Selected stream or branch.
+- Available subjects.
+- Available games.
+- Total games played.
+- Total points.
+- Current level.
+- Badges.
+- Streak.
+- Subject-wise performance.
+- Topic-wise progress.
+- Strengths.
+- Weaknesses.
+- Recommended games.
+- Recent activities.
+
+Students should easily understand what to study and what game to play next.
+
+# 13. GAMIFICATION AND REWARDS
+
+Implement:
+- XP points.
+- Coins.
+- Levels.
+- Badges.
+- Daily streaks.
+- Achievements.
+- Leaderboards.
+- Daily missions.
+- Weekly challenges.
+- Special rewards.
+- Unlockable game themes.
+
+Example achievements:
+- Math Genius.
+- Science Explorer.
+- Coding Ninja.
+- Memory Master.
+- Formula Champion.
+- Engineering Expert.
+- Consistency Star.
+- Perfect Streak.
+
+Rewards must encourage learning rather than only speed or guessing.
+
+# 14. TEACHER AND ADMIN DASHBOARD
+
+Create role-based dashboards.
+
+### Teacher features
+- View students.
+- Create classes.
+- Assign subjects.
+- Assign topics.
+- Assign games.
+- Create assessments.
+- Monitor student progress.
+- View topic-wise performance.
+- Identify struggling students.
+- Review learning reports.
+
+### Admin features
+- Manage users.
+- Manage classes.
+- Manage Intermediate streams.
+- Manage B.Tech branches.
+- Manage semesters.
+- Manage subjects.
+- Manage units and topics.
+- Manage game content.
+- Manage question banks.
+- Manage syllabus configurations.
+- Manage roles and permissions.
+- View platform analytics.
+
+Administrators must be able to add, edit, and remove curriculum content without changing source code.
+
+# 15. COMPLETE CURRICULUM MANAGEMENT
+
+Create a scalable curriculum database with this hierarchy:
+
+Educational Category → Board/University → Academic Year/Regulation → Class/Year → Stream/Branch → Semester → Subject → Unit/Chapter → Topic → Subtopic → Learning Objective → Game.
+
+Every topic should have:
+- Unique identifier.
+- Topic name.
+- Description.
+- Learning objective.
+- Difficulty.
+- Related subject.
+- Relevant game.
+- Questions.
+- Explanations.
+- Completion status.
+
+Allow administrators to import, edit, and update syllabus content.
+
+Support different board and university curricula.
+
+If a topic has not yet been populated with verified content, clearly mark it as unavailable or pending rather than pretending that it is complete.
+
+# 16. UI/UX DESIGN REQUIREMENTS
+
+Make the platform look like a professional modern educational gaming product.
+
+Design requirements:
+- Modern and attractive interface.
+- Responsive layout.
+- Desktop, tablet, and mobile support.
+- Smooth animations.
+- Interactive cards.
+- Attractive icons.
+- Game-themed dashboards.
+- Clear navigation.
+- Student-friendly interface.
+- Fast loading.
+- Consistent design system.
+
+Use different visual themes according to educational level.
+
+School:
+- Colourful.
+- Friendly.
+- Cartoon-inspired.
+- Fun characters.
+
+Intermediate:
+- Modern.
+- Competitive.
+- Energetic.
+- Engaging.
+
+B.Tech:
+- Professional.
+- Futuristic.
+- Technology-inspired.
+- Advanced gaming aesthetics.
+
+Provide dark mode and light mode.
+
+Do not sacrifice usability for visual effects.
+
+# 17. TECHNOLOGY STACK – USE WHATEVER IS REQUIRED
+
+You have complete freedom to select the best technologies.
+
+You may use:
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- Other suitable frameworks.
+
+Backend:
+- Node.js
+- Express
+- Python
+- FastAPI
+- Django
+- Other suitable backend technologies.
+
+Database:
+- PostgreSQL
+- MySQL
+- MongoDB
+- Firebase
+- Supabase
+- Other suitable database technologies.
+
+Game development:
+- JavaScript game engines.
+- HTML5 Canvas.
+- SVG.
+- Phaser.
+- Three.js.
+- Other suitable technologies.
+
+AI/ML:
+- Python.
+- Scikit-learn.
+- TensorFlow.
+- PyTorch.
+- Suitable AI APIs.
+
+Choose the technology based on the existing project and actual requirements.
+
+Do not force a complete technology migration if the current stack can support the required functionality.
+
+If migration is necessary, explain why and implement it properly.
+
+Do not create fake buttons, non-functional links, placeholder dashboards, or features that only look functional.
+
+# 18. SECURITY AND PERFORMANCE
+
+Implement:
+- Secure authentication.
+- Role-based access control.
+- Input validation.
+- Secure password handling.
+- Protected student information.
+- Database validation.
+- Error handling.
+- Loading states.
+- Responsive performance.
+- Maintainable code.
+- Reusable components.
+
+Avoid exposing secret API keys in frontend code.
+
+# 19. TESTING AND QUALITY ASSURANCE
+
+Test the complete application.
+
+Verify:
+- Student registration.
+- Login and logout.
+- Class selection.
+- Intermediate stream selection.
+- B.Tech branch selection.
+- Semester selection.
+- Subject navigation.
+- Topic navigation.
+- Game launch.
+- Actual gameplay.
+- Scoring.
+- Rewards.
+- Progress saving.
+- Adaptive recommendations.
+- Teacher dashboard.
+- Admin dashboard.
+- Mobile responsiveness.
+
+Fix all critical errors before declaring the project complete.
+
+# 20. FINAL DELIVERABLES
+
+I want a complete working GameMind AI application, not just a design or demonstration.
+
+Deliver:
+
+1. Complete upgraded source code.
+2. Frontend.
+3. Backend, if required.
+4. Database schema and setup.
+5. Curriculum structure.
+6. Functional educational games.
+7. Student dashboard.
+8. Teacher dashboard.
+9. Admin dashboard.
+10. AI/adaptive learning functionality.
+11. Setup and installation instructions.
+12. Testing instructions.
+13. Documentation explaining the architecture.
+
+Make sure the application can actually run.
+
+# 21. MOST IMPORTANT FINAL INSTRUCTIONS
+
+- Support School, Intermediate, and B.Tech students in one unified platform.
+- Include class-wise, year-wise, branch-wise, and semester-wise curriculum structures.
+- Cover subjects, units, chapters, topics, and subtopics.
+- Make games relevant to the exact academic topic.
+- Make gameplay appropriate for the student's age and educational level.
+- Make games entertaining, funny, innovative, interactive, and educational.
+- Do not turn every game into a basic MCQ quiz.
+- Include practical simulations and real-world problem-solving.
+- Make the platform useful for both learning and exam preparation.
+- Do not claim complete syllabus coverage when content is missing.
+- Preserve and improve my existing project.
+- Use any programming language or framework necessary.
+- Prioritise actual functionality over merely attractive UI.
+
+**FINAL GOAL:**
+
+Transform GameMind AI into a complete AI-powered gamified education ecosystem where a Class 1 student, a Class 10 student, an Intermediate student, and a B.Tech engineering student can all learn their own academic subjects through games designed specifically for their educational level.
+
+The experience should make students feel that they are playing an exciting game while actually understanding, practising, and mastering their academic subjects.
+
+Build something innovative, memorable, scalable, and genuinely useful for students.

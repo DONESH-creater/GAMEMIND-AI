@@ -1,0 +1,8 @@
+{
+  "name": "Remix GameMind AI new",
+  "description": "Play. Learn. Analyse. Improve. Multi-game educational arcade with learning analytics, transparent performance prediction, and adaptive study coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

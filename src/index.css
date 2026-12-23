@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-arcade-ink: #172038;
+  --color-arcade-muted: #52607d;
+  --color-arcade-bg: #f4f7ff;
+  --color-arcade-purple: #6c47ff;
+  --color-arcade-blue: #2563eb;
+  --color-arcade-cyan: #06b6d4;
+  --color-arcade-yellow: #facc15;
+  --color-arcade-orange: #f97316;
+  --color-arcade-pink: #ec4899;
+  --color-arcade-emerald: #10b981;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #f4f7ff;
+    color: #172038;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 3px solid #6c47ff;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle playful grid canvas backdrop */
+.arcade-canvas {
+  background-color: #f4f7ff;
+  background-image:
+    radial-gradient(at 8% 12%, rgba(108, 71, 255, 0.08) 0px, transparent 42%),
+    radial-gradient(at 92% 10%, rgba(6, 182, 212, 0.09) 0px, transparent 40%),
+    radial-gradient(at 78% 88%, rgba(250, 204, 21, 0.09) 0px, transparent 38%),
+    radial-gradient(rgba(23, 32, 56, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+}
+
+@layer components {
+  /* Crisp arcade tactile card and button elevation (single-level depth) */
+  .arcade-card {
+    background-color: #ffffff;
+    border: 2px solid #172038;
+    box-shadow: 0 5px 0 0 #172038;
+    transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .arcade-card-hover:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 0 0 #172038;
+  }
+
+  .arcade-btn {
+    border: 2px solid #172038;
+    box-shadow: 0 4px 0 0 #172038;
+    transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+  }
+
+  .arcade-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 0 0 #172038;
+  }
+
+  .arcade-btn:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 0 #172038;
+  }
+
+  .arcade-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+/* Smooth 3D card flip for Memory Match */
+.memory-card-perspective {
+  perspective: 900px;
+}
+
+.memory-card-inner {
+  transform-style: preserve-3d;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.memory-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.memory-card-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.memory-card-front {
+  transform: rotateY(180deg);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-pop-in {
+  animation: popIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-shake {
+  animation: shakeX 320ms ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-pop-in,
+  .animate-shake {
+    animation: none !important;
+  }
+  .arcade-card,
+  .arcade-btn,
+  .memory-card-inner {
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
